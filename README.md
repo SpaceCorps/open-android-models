@@ -1,4 +1,4 @@
-# open-android-models
+# open-android-models: tool calling and game AI for Gemini Nano on Android
 
 [![CI](https://github.com/SpaceCorps/open-android-models/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/open-android-models/actions/workflows/ci.yml)
 ![Status: pre-release](https://img.shields.io/badge/status-pre--release-orange)
@@ -32,6 +32,7 @@ It is the Android sibling of [open-apple-models](https://github.com/SpaceCorps/o
 - [Limitations](#limitations)
 - [Relation to open-apple-models](#relation-to-open-apple-models)
 - [Contributing](#contributing)
+- [Related projects](#related-projects)
 - [License](#license)
 
 ## What it does
@@ -614,6 +615,14 @@ export ANDROID_HOME=/path/to/android/sdk
 - The README's Kotlin examples have tested copies in [`ReadmeExamplesTest.kt`](oam-game/src/test/kotlin/com/spacecorps/oam/readme/ReadmeExamplesTest.kt) (run against scripted models) and [`ReadmeAndroidExamples.kt`](oam-mlkit/src/test/kotlin/com/spacecorps/oam/readme/ReadmeAndroidExamples.kt) (compiled only). Change both together: the build fails when they differ.
 - Commit messages start with the module or area: `oam-core: …`, `oam-mlkit: …`, `build: …`, `docs: …`.
 - Design notes are in [docs/DESIGN.md](docs/DESIGN.md), the Android protocol differences in [docs/PROTOCOL.md](docs/PROTOCOL.md).
+
+## Related projects
+
+- [open-apple-models](https://github.com/SpaceCorps/open-apple-models): tool calling and game AI for Apple's on-device Foundation Models
+- [Space3d](https://github.com/SpaceCorps/Space3d): cross-platform 3D game engine in Rust
+- [SpaceCorps 2027](https://github.com/SpaceCorps/play): the space MMO built on Space3d
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
 
 ## License
 
