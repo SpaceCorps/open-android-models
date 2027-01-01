@@ -626,6 +626,6 @@ Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/Space
 
 ## License
 
-MIT, © 2026 SpaceCorps Technology OÜ. See [LICENSE](LICENSE).
+MIT, © 2027 SpaceCorps Technology OÜ. See [LICENSE](LICENSE).
 
 Not affiliated with Google or Apple. Android, Gemini, Gemini Nano, AICore and ML Kit are Google's names for its products. Use of Gemini Nano through ML Kit is subject to the [ML Kit GenAI terms](https://developers.google.com/ml-kit/genai-terms).
