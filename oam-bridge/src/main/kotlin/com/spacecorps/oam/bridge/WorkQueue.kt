@@ -64,7 +64,10 @@ internal class WorkQueue(private val scope: CoroutineScope) {
             tail = done
             val job = scope.launch(Slot(this, token), start = CoroutineStart.LAZY) {
                 if (previous != null) withContext(NonCancellable) { previous.await() }
-                var result: Result<JsonElement> = if (!currentCoroutineContext().isActive) {
+                // cancelAll marks the batch first. The previous job can release us
+                // before cancelAll reaches this job's cancel() call.
+                val cancelled = synchronized(lock) { items[token]?.cancelled != false }
+                var result: Result<JsonElement> = if (cancelled || !currentCoroutineContext().isActive) {
                     Result.failure(BridgeError.cancelled("The request was cancelled before it started."))
                 } else {
                     try {

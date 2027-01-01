@@ -358,7 +358,7 @@ class SessionTest {
     @Test
     fun cancelledTurnNeverCommitsLater() = runBlocking<Unit> {
         repeat(50) {
-            val harness = BridgeHarness()
+            val harness = BridgeHarness(BridgeConfiguration(modelAvailability = { BridgeHarness.TEST_AVAILABILITY }, defaultToolTimeout = null))
             val id = harness.createSession(
                 steps = """[{"toolCalls": [{"name": "open_gate", "arguments": {"gate": "x"}}]}, {"text": "Opened."}, {"text": "Again."}]""",
                 tools = "[$openGate]",
